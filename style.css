@@ -1,0 +1,92 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f2f7f5;
+margin: 0;
+padding: 0;
+display: flex;
+justify-content: center;
+}
+.container {
+max-width: 900px;
+width: 90%;
+display: flex;
+flex-direction: column;
+gap: 20px;
+padding: 20px;
+background: white;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.header {
+display: flex;
+justify-content: center;
+}
+.header h1 {
+color: #1a7f4b;
+font-size: 2rem;
+}
+.content {
+display: flex;
+flex-direction: row;
+gap: 20px;
+}
+.poster {
+width: 40%;
+border-radius: 10px;
+}
+.text {
+display: flex;
+flex-direction: column;
+justify-content: center;
+width: 60%;
+gap: 15px;
+}
+.text h2 {
+color: #0b5733;
+}
+.footer {
+text-align: center;
+padding-top: 10px;
+font-size: 0.9rem;
+color: #555;
+}
+.reviews {
+margin-top: 20px;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.reviews h2 {
+color: #1a7f4b;
+font-size: 1.6rem;
+}
+.review-cards {
+display: flex;
+flex-direction: row;
+gap: 20px;
+flex-wrap: wrap;
+}
+.card {
+background: #f4f4f4;
+padding: 25px;
+border-radius: 10px;
+width: 260px;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+.card-logo {
+width: 80px;
+margin-bottom: 10px;
+}
+.score {
+font-size: 1.4rem;
+font-weight: bold;
+color: #0b5733;
+}
+.crit {
+font-size: 0.95rem;
+color: #333;
+}
